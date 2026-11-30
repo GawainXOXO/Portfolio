@@ -154,11 +154,39 @@ export const PROJECTS: Project[] = [
     slug: "bookexchange",
     title: "BookExchange",
     summary: {
-      id: "Aplikasi manajemen perpustakaan berbasis web: mahasiswa bisa meminjam buku, pustakawan mengelola inventaris dan memantau peminjaman. Fitur utama: CRUD dan autentikasi pengguna.",
-      en: "A web-based library management app where students borrow books and librarians manage inventory and monitor borrowing. Key features: CRUD and user authentication.",
+      id: "Toko buku online berbasis Laravel dari proyek kelompok kuliah: pembeli bisa mencari buku, melihat detail, dan checkout, sementara admin mengelola buku, kategori, dan pesanan. Aku merapikan codebase-nya sampai jalan end-to-end, lengkap dengan test dan REST API.",
+      en: "A Laravel online bookstore from a university group project: shoppers search books, view details, and check out, while admins manage books, categories, and orders. I cleaned up the codebase until it worked end to end, with tests and a REST API.",
     },
-    stack: ["Laravel", "PHP", "CRUD", "Authentication"],
+    stack: ["Laravel", "PHP", "Blade", "Bootstrap", "SQLite/MySQL", "PHPUnit", "REST API"],
     year: "2024",
+    repo: "https://github.com/GawainXOXO/bookexchangeAOL",
+    thumb: "/projects/bookexchange/bookexchange-showcase.jpg",
+    image: {
+      src: "/projects/bookexchange/bookexchange-showcase.jpg",
+      alt: { id: "Halaman koleksi, halaman admin, dan dua tampilan ponsel BookExchange", en: "BookExchange collection page, admin page, and two phone views" },
+      w: 3898,
+      h: 1000,
+    },
+    role: { id: "Back-End Developer", en: "Back-End Developer" },
+    problem: {
+      id: "Versi awal proyek kelompok tidak bisa dipakai: 7 dari 9 halaman error dan 2 sisanya kosong. Nama kolom database berbeda-beda antara migration, model, dan form, sehingga menyimpan buku selalu gagal. Beberapa view dan method controller belum dibuat, path gambar salah, dan validasi seperti ISBN tidak masuk akal.",
+      en: "The original group project was unusable: 7 of 9 pages crashed and the other 2 were blank. Column names differed between migrations, models, and forms, so saving a book always failed. Several views and controller methods were missing, image paths were wrong, and validation such as the ISBN rule made no sense.",
+    },
+    thinking: {
+      id: "Aku mencatat dulu status setiap halaman sebelum mengubah apa pun, lalu memperbaiki dari fondasinya: skema database dan relasi model. Setelah data konsisten, controller dipisah per peran (pembeli, admin, API) dan validasi dikumpulkan di Form Request supaya halaman admin dan API memakai aturan yang sama. Test ditulis untuk tiap alur agar perbaikan tidak rusak lagi.",
+      en: "I first recorded the status of every page before changing anything, then fixed from the foundation: the database schema and model relationships. Once the data was consistent, I split controllers by role (shopper, admin, API) and moved validation into Form Requests so the admin pages and the API share the same rules. I wrote tests for each flow so the fixes stay fixed.",
+    },
+    workflow: [
+      { id: "Menyamakan nama kolom di migration, model, seeder, dan form, serta memperbaiki relasi Eloquent.", en: "Unified column names across migrations, models, seeders, and forms, and fixed the Eloquent relationships." },
+      { id: "Memisah controller menjadi halaman pembeli, panel admin, dan REST API, dengan validasi di Form Request.", en: "Split controllers into shopper pages, an admin panel, and a REST API, with validation in Form Requests." },
+      { id: "Membuat view yang hilang (koleksi, detail, checkout, edit, kategori, pembeli) dengan satu layout dan komponen form.", en: "Built the missing views (collection, detail, checkout, edit, categories, buyers) with one layout and shared form components." },
+      { id: "Membuat checkout dengan transaksi database dan row lock agar stok tidak bisa minus.", en: "Implemented checkout with a database transaction and row lock so stock can never go negative." },
+      { id: "Menambahkan 14 feature test, GitHub Actions, dan README dengan screenshot serta cara menjalankan.", en: "Added 14 feature tests, GitHub Actions, and a README with screenshots and setup steps." },
+    ],
+    impact: {
+      id: "Semua halaman berjalan dari katalog sampai checkout dan panel admin, 14 test lulus, dan proyek bisa dijalankan siapa saja dengan beberapa perintah karena default-nya SQLite.",
+      en: "Every page works from catalog to checkout and the admin panel, all 14 tests pass, and anyone can run the project with a few commands since it defaults to SQLite.",
+    },
   },
   {
     slug: "frontend-react",
