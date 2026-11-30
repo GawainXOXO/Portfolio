@@ -30,6 +30,7 @@ export const UI = {
   cv: { preview: { id: "Lihat CV", en: "Preview CV" }, download: { id: "Unduh CV", en: "Download CV" } },
   demo: { id: "Demo", en: "Live demo" },
   repo: { id: "Kode", en: "Source" },
+  paper: { id: "Paper", en: "Paper" },
   contactTitle: { id: "Mari ngobrol", en: "Let's talk" },
   contactLead: {
     id: "Terbuka untuk peluang kerja, kolaborasi, dan proyek freelance.",

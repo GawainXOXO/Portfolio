@@ -66,6 +66,7 @@ export type Project = {
   year: string;
   demo?: string;
   repo?: string;
+  paper?: string;
   confidential?: boolean;
   image?: { src: string; alt: L; w: number; h: number };
   thumb?: string;
@@ -125,8 +126,29 @@ export const PROJECTS: Project[] = [
       id: "Skripsi: sistem pengenalan Bahasa Isyarat Indonesia berbasis LSTM dan computer vision untuk mendukung aksesibilitas, dengan membandingkan beberapa konfigurasi model AI untuk menemukan pendekatan yang andal di dunia nyata.",
       en: "Undergraduate thesis: an LSTM-based Indonesian Sign Language recognition system using computer vision to support accessibility, comparing several AI model configurations to find approaches that hold up in real-world use.",
     },
-    stack: ["Python", "LSTM", "Computer Vision", "Machine Learning"],
+    stack: ["Python", "LSTM", "MediaPipe", "Computer Vision", "Machine Learning"],
     year: "2026",
+    paper: "https://ieeexplore.ieee.org/document/11712735",
+    role: { id: "Peneliti dan penulis pertama (bersama Azani Cempaka Sari)", en: "Researcher and first author (with Azani Cempaka Sari)" },
+    problem: {
+      id: "Penelitian sebelumnya menunjukkan akurasi tinggi untuk pengenalan gestur SIBI (Sistem Isyarat Bahasa Indonesia) dengan landmark MediaPipe Holistic dan LSTM, tetapi hanya diuji pada kondisi bersih. Di dunia nyata ekstraksi landmark bisa tidak stabil karena noise dan landmark yang terhalang (occlusion), dan ketahanan model terhadap kondisi itu belum banyak dievaluasi.",
+      en: "Earlier work showed high accuracy for SIBI (Indonesian Sign System) gesture recognition using MediaPipe Holistic landmarks and LSTM, but only under clean conditions. In real use, landmark extraction can become unstable because of noise and occluded landmarks, and how well the model holds up under those conditions had been evaluated very little.",
+    },
+    thinking: {
+      id: "Aku tidak hanya mengejar akurasi pada data bersih, tetapi bertanya seberapa andal model saat input terganggu. Karena itu aku mereproduksi model dari penelitian acuan sebagai baseline, lalu membandingkannya dengan model berdata kustom dan model dengan pelatihan yang sadar gangguan (perturbation-aware), diuji pada beberapa jenis gangguan.",
+      en: "Instead of only chasing accuracy on clean data, I asked how reliable the model is when its input is disturbed. So I reproduced the reference study's model as a baseline, then compared it with a custom-dataset model and a perturbation-aware training model, tested under several kinds of perturbation.",
+    },
+    workflow: [
+      { id: "Mereproduksi model MediaPipe-LSTM dari penelitian acuan sebagai baseline.", en: "Reproduced the MediaPipe-LSTM model from the reference study as a baseline." },
+      { id: "Membangun model dengan dataset kustom sebagai pembanding.", en: "Built a model on a custom dataset for comparison." },
+      { id: "Mengevaluasi ketiga konfigurasi model pada kondisi bersih dan di bawah gangguan, terutama Gaussian noise dan occlusion landmark.", en: "Evaluated the three model configurations on clean data and under perturbations, mainly Gaussian noise and landmark occlusion." },
+      { id: "Mengeksplorasi strategi peningkatan ketahanan secara bertahap: offline augmentation, semi on-the-fly perturbation, curriculum-based perturbation scheduling, dan simulasi gangguan lokal yang realistis.", en: "Progressively explored robustness strategies: offline augmentation, semi on-the-fly perturbation generation, curriculum-based perturbation scheduling, and realistic localized perturbation simulation." },
+      { id: "Menulis temuannya menjadi paper yang dipublikasikan di IEEE.", en: "Wrote up the findings as a paper published on IEEE." },
+    ],
+    impact: {
+      id: "Model baseline hasil reproduksi mencapai akurasi 91,8% pada kondisi bersih tetapi turun drastis saat ada Gaussian noise dan occlusion. Model dengan pelatihan sadar gangguan mencapai 96,1% pada kondisi bersih, serta 61,8% pada noise level 0,05 dan 53,2% pada occlusion level 0,1. Kesimpulannya, pelatihan semi on-the-fly membantu ketahanan model terhadap gangguan, dan adaptasi terhadap ekstraksi landmark yang tidak stabil masih perlu terus ditingkatkan.",
+      en: "The reproduced baseline reached 91.8% clean-condition accuracy but degraded significantly under Gaussian noise and occlusion. The perturbation-aware model reached 96.1% on clean data, plus 61.8% at noise level 0.05 and 53.2% at occlusion level 0.1. In conclusion, semi on-the-fly training helps robustness to perturbations, and adapting to unstable landmark extraction still needs further improvement.",
+    },
   },
   {
     slug: "bookexchange",

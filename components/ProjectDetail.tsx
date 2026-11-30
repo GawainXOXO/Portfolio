@@ -58,6 +58,7 @@ export function ProjectDetail({ slug }: { slug: string }) {
       )}
       <div className="mt-6 flex gap-5 px text-[0.65rem] uppercase">
         {p.demo && <a href={p.demo} className="text-accent hover:underline">{UI.demo[lang]} ↗</a>}
+        {p.paper && <a href={p.paper} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">{UI.paper[lang]} ↗</a>}
         {p.repo && <a href={p.repo} className="text-accent hover:underline">{UI.repo[lang]} ↗</a>}
       </div>
     </article>
