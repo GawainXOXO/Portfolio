@@ -155,7 +155,27 @@ export const PROJECTS: Project[] = [
       w: 3261,
       h: 1080,
     },
+    demo: "https://gawainxoxo.github.io/Jockey/",
+    problem: {
+      id: "Website versi awal hanya nyaman dibuka di layar desktop: di ponsel halaman melebar sampai lebih dari tiga kali lebar layar sehingga harus digeser ke samping, teks mengecil, dan menu tidak terbaca. Selain itu, path aset yang salah membuat gambar dan gaya tidak muncul kalau di-host dari root repo.",
+      en: "The original website only worked well on desktop: on a phone the page was over three times the screen width, forcing sideways scrolling, with tiny text and an unreadable menu. Wrong asset paths also meant images and styles failed to load when hosted from the repo root.",
+    },
+    thinking: {
+      id: "Aku mempertahankan desain desktop apa adanya dan menambahkan satu lapisan responsif terpisah (responsive.css) dengan breakpoint untuk laptop, tablet, dan ponsel. Dengan begitu perubahan tidak merusak halaman yang sudah ada, dan tiap halaman cukup memuat satu stylesheet tambahan.",
+      en: "I kept the desktop design as is and added a separate responsive layer (responsive.css) with breakpoints for laptop, tablet, and phone. That way nothing breaks on the existing pages, and each page only needs one extra stylesheet.",
+    },
     role: { id: "Front-End Developer", en: "Front-End Developer" },
+    workflow: [
+      { id: "Mengukur masalah: lebar halaman 1300 sampai 1800px pada layar ponsel 390px.", en: "Measured the problem: 1300 to 1800px page width on a 390px phone screen." },
+      { id: "Memperbaiki path aset, stylesheet, dan script agar situs bisa di-host dari root repo.", en: "Fixed asset, stylesheet, and script paths so the site can be hosted from the repo root." },
+      { id: "Membuat layout responsif dan menu hamburger untuk lima halaman (beranda, harga, event, tentang, kontak).", en: "Built responsive layouts and a hamburger menu for the five pages (home, price, events, about, contact)." },
+      { id: "Merapikan JavaScript: validasi form kontak hanya berjalan di halaman kontak, pesan error tidak menumpuk.", en: "Cleaned up the JavaScript: contact form validation only runs on the contact page and error messages no longer pile up." },
+      { id: "Menguji tampilan di lebar 390, 820, dan 1440px, lalu mempublikasikan demo lewat GitHub Pages.", en: "Tested at 390, 820, and 1440px widths, then published a live demo through GitHub Pages." },
+    ],
+    impact: {
+      id: "Semua halaman muat tanpa scroll horizontal di ponsel, tablet, dan desktop. Pengunjung bisa membuka demo langsung dan mencoba menu serta form, bukan hanya melihat gambar.",
+      en: "Every page fits without horizontal scrolling on phone, tablet, and desktop. Visitors can open the live demo and try the menu and form instead of only viewing screenshots.",
+    },
   },
   {
     slug: "frontend-react",
