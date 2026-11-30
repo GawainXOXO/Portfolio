@@ -139,15 +139,16 @@ export const PROJECTS: Project[] = [
     year: "2024",
   },
   {
-    slug: "jockey-conference-center",
-    title: "Jockey's Conference Center",
+    slug: "frontend-react",
+    title: "Front-End Website Projects",
     summary: {
-      id: "Website multi-halaman untuk pusat konferensi dan pameran (beranda, harga, event, tentang, kontak) dengan HTML, CSS, dan JavaScript murni. Tampilannya responsif dari ponsel sampai desktop, lengkap dengan menu hamburger dan validasi form kontak.",
-      en: "A multi-page website for a conference and exhibition center (home, price, events, about, contact) built with plain HTML, CSS, and JavaScript. Fully responsive from phone to desktop, with a hamburger menu and contact form validation.",
+      id: "Beberapa proyek front-end yang berfokus pada antarmuka intuitif dan ramah pengguna, menerapkan prinsip UI/UX. Termasuk website Jockey's Conference Center (HTML, CSS, JavaScript) yang responsif dari ponsel sampai desktop, plus proyek React.",
+      en: "Several front-end projects focused on intuitive, user-friendly interfaces, applying UI/UX principles. Includes the Jockey's Conference Center website (HTML, CSS, JavaScript), fully responsive from phone to desktop, plus React projects.",
     },
-    stack: ["HTML", "CSS", "JavaScript", "Responsive Design"],
+    stack: ["React", "HTML", "CSS", "JavaScript", "Responsive Design", "UI/UX"],
     year: "2023",
     repo: "https://github.com/GawainXOXO/Jockey",
+    demo: "https://gawainxoxo.github.io/Jockey/",
     thumb: "/projects/jockey/jockey-showcase.jpg",
     image: {
       src: "/projects/jockey/jockey-showcase.jpg",
@@ -155,7 +156,7 @@ export const PROJECTS: Project[] = [
       w: 3261,
       h: 1080,
     },
-    demo: "https://gawainxoxo.github.io/Jockey/",
+    role: { id: "Front-End Developer", en: "Front-End Developer" },
     problem: {
       id: "Website versi awal hanya nyaman dibuka di layar desktop: di ponsel halaman melebar sampai lebih dari tiga kali lebar layar sehingga harus digeser ke samping, teks mengecil, dan menu tidak terbaca. Selain itu, path aset yang salah membuat gambar dan gaya tidak muncul kalau di-host dari root repo.",
       en: "The original website only worked well on desktop: on a phone the page was over three times the screen width, forcing sideways scrolling, with tiny text and an unreadable menu. Wrong asset paths also meant images and styles failed to load when hosted from the repo root.",
@@ -164,7 +165,6 @@ export const PROJECTS: Project[] = [
       id: "Aku mempertahankan desain desktop apa adanya dan menambahkan satu lapisan responsif terpisah (responsive.css) dengan breakpoint untuk laptop, tablet, dan ponsel. Dengan begitu perubahan tidak merusak halaman yang sudah ada, dan tiap halaman cukup memuat satu stylesheet tambahan.",
       en: "I kept the desktop design as is and added a separate responsive layer (responsive.css) with breakpoints for laptop, tablet, and phone. That way nothing breaks on the existing pages, and each page only needs one extra stylesheet.",
     },
-    role: { id: "Front-End Developer", en: "Front-End Developer" },
     workflow: [
       { id: "Mengukur masalah: lebar halaman 1300 sampai 1800px pada layar ponsel 390px.", en: "Measured the problem: 1300 to 1800px page width on a 390px phone screen." },
       { id: "Memperbaiki path aset, stylesheet, dan script agar situs bisa di-host dari root repo.", en: "Fixed asset, stylesheet, and script paths so the site can be hosted from the repo root." },
@@ -176,16 +176,6 @@ export const PROJECTS: Project[] = [
       id: "Semua halaman muat tanpa scroll horizontal di ponsel, tablet, dan desktop. Pengunjung bisa membuka demo langsung dan mencoba menu serta form, bukan hanya melihat gambar.",
       en: "Every page fits without horizontal scrolling on phone, tablet, and desktop. Visitors can open the live demo and try the menu and form instead of only viewing screenshots.",
     },
-  },
-  {
-    slug: "frontend-react",
-    title: "Front-End Website Projects",
-    summary: {
-      id: "Beberapa proyek front-end dengan React yang berfokus pada antarmuka intuitif dan ramah pengguna, menerapkan prinsip UI/UX di seluruh proses desain.",
-      en: "Several front-end projects built with React, focused on intuitive, user-friendly interfaces and applying UI/UX principles throughout the design process.",
-    },
-    stack: ["React", "UI/UX", "Web Development"],
-    year: "2023",
   },
 ];
 
