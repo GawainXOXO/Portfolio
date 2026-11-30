@@ -139,6 +139,25 @@ export const PROJECTS: Project[] = [
     year: "2024",
   },
   {
+    slug: "jockey-conference-center",
+    title: "Jockey's Conference Center",
+    summary: {
+      id: "Website multi-halaman untuk pusat konferensi dan pameran (beranda, harga, event, tentang, kontak) dengan HTML, CSS, dan JavaScript murni. Tampilannya responsif dari ponsel sampai desktop, lengkap dengan menu hamburger dan validasi form kontak.",
+      en: "A multi-page website for a conference and exhibition center (home, price, events, about, contact) built with plain HTML, CSS, and JavaScript. Fully responsive from phone to desktop, with a hamburger menu and contact form validation.",
+    },
+    stack: ["HTML", "CSS", "JavaScript", "Responsive Design"],
+    year: "2023",
+    repo: "https://github.com/GawainXOXO/Jockey",
+    thumb: "/projects/jockey/jockey-showcase.jpg",
+    image: {
+      src: "/projects/jockey/jockey-showcase.jpg",
+      alt: { id: "Website Jockey's Conference Center di desktop dan tiga tampilan ponsel", en: "Jockey's Conference Center website on desktop and three phone views" },
+      w: 3261,
+      h: 1080,
+    },
+    role: { id: "Front-End Developer", en: "Front-End Developer" },
+  },
+  {
     slug: "frontend-react",
     title: "Front-End Website Projects",
     summary: {
